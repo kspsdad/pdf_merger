@@ -6,7 +6,7 @@
 
 ## 安装依赖
 
-在 VS Code 中打开终端（`` Ctrl+` ``），运行一次即可：
+需求安装PDF读取修改包为PyMuPDF，安装路径：
 
 ```
 pip install PyMuPDF
